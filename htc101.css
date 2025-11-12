@@ -1,0 +1,45 @@
+@charset "utf-8";
+/* htc101.html
+    ke2b29
+    ミン・カウン・ミィン
+*/
+
+*{
+    padding:0;
+}
+body{
+    font-family:'MS P ゴシック',sans-serif;
+    font-size: 18px;
+    margin-top: 30px;
+    
+    margin-left: 10px;
+    background-color: #69c;
+    color: #fff;
+}
+h1{
+    font-size: 90%;
+    padding-left: 10px;
+    padding-bottom: 5px;
+    border-left:solid 5px #36f;
+    border-bottom: solid 1px #36f;
+    letter-spacing: 0.4em;
+}
+h2,h3{
+    font-size: 80%;
+    color: #9cf;
+}
+p{
+    text-indent:1em;
+    margin: 0%;
+    border: 0%;
+}
+#kasen{
+    text-decoration: underline;
+    color: #ffc;
+}
+.waku{
+    font-size: 75%;
+    margin: 0%;
+    padding: 1.3em;
+    border:solid 1px #666;
+}

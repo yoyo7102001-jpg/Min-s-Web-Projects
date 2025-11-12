@@ -1,0 +1,39 @@
+@charset "utf-8";
+/* htc101.html
+    ke2b29
+    ミン・カウン・ミィン
+*/
+
+*{
+ margin: 0;
+    padding: 0;
+    font-size: 100%;
+}
+
+body{
+    font-family: 'Arial Black',sans-serif;
+}
+h1{
+    font-size: 1.2em;
+    margin: 20px;
+    padding: 0 7px;
+    border-left: solid 5px #f36;
+}
+#g_navi{
+    list-style-type: none;
+    width: 100%;
+    background-color: #f36;
+    height: 80px;
+    border-bottom: solid 1px #c36;
+}
+#g_navi li{
+    color: #ffff;
+    font-weight: bold;
+    float: left;
+    width: 125px;
+    height: 80px;
+    line-height: 80px;
+    text-align: center;
+    border-right: solid 1px #ffff;
+    background-color: #f06;
+}

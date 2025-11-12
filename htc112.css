@@ -1,0 +1,49 @@
+@charset "utf-8";
+/* htc101.html
+    ke2b29
+    ミン・カウン・ミィン
+*/
+body{
+    font-size: 13px;
+    height: 1.3em;
+    font-family: 'MS P ゴシック','osaka',sans-serif;
+}
+#box{
+    width: 600px;
+    margin-top: 0;
+    margin-bottom: 0;
+    margin-left: 0;
+    margin-right: 0;
+    padding: 0;
+    position: relative;
+    left: 100px;
+}
+#images{
+    position: absolute;
+    top: 110px;
+}
+#text{
+    position: absolute;
+    top: 110px;
+    left: 260px;
+}
+#top{
+    position: absolute;
+    top: 50px;
+    left: 0;
+}
+#photo{
+    position: absolute;
+    top: 50px;
+    left: 55px;
+}
+#map{
+    position: absolute;
+    top: 50px;
+    left: 110px;
+}
+#mail{
+    position: absolute;
+    top: 50px;
+    right: 55px;
+}

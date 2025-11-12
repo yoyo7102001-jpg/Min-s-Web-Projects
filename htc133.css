@@ -1,0 +1,207 @@
+@charset "utf-8";
+/* htc101.html
+    ke2b29
+    ミン・カウン・ミィン
+*/
+*{
+    padding: 0;
+    margin: 0;
+    font-size: 100%;
+}
+body{
+    background-image: url(../images/htc133_bk_body.jpg);
+    background-position: left top;
+    background-repeat: all repeat;
+}
+ul{
+    list-style-type: none;
+}
+#container{
+    width: 950px;
+    margin-top: 20px;
+    margin-left: auto;
+    margin-right: auto;
+    margin-bottom: 0;
+}
+#header{
+    width: 950px;
+    padding-bottom: 20px;
+}
+#nav{
+    width: 200px;
+    height: 340px;
+    float: left;
+    position: relative;
+}
+#nav ul{
+    width: 180px;
+    padding-top: 5px;
+    padding-bottom: 5px;
+    padding-left: 10px;
+    padding-right: 10px;
+    background-color: #efe8d3;
+    position: fixed;
+}
+#nav li{
+    width: 175px;
+    height: 43px;
+    margin-top: 10px;
+    margin-bottom: 10px;
+    margin-left: 0;
+    margin-right: 0;
+    padding-bottom: 10px;
+    border-bottom: dotted 1px #cdbea0;
+}
+#nav a{
+    display: block;
+    width: 165px;
+    height: 33px;
+    line-height: 23px;
+    padding-top: 10px;
+    padding-left: 5px;
+    padding-right: 5px;
+    padding-bottom: 0;
+}
+#nav a:link,
+:visited{
+    font-size: 0.8em;
+    text-decoration: none;
+    text-align: right;
+    color: #432519;
+    font-weight: bold;
+}
+#company a{
+    background-image:url(../images/htc133_btn_nav01.png);
+}
+#company a:hover{
+    background-image:url(../images/htc133_btn_nav01_on.png);
+}
+#menu a{
+    background-image:url(../images/htc133_btn_nav02.png);
+}
+#menu a:hover{
+    background-image:url(../images/htc133_btn_nav02_on.png);
+}
+#special a{
+    background-image:url(../images/htc133_btn_nav03.png);
+}
+#special a:hover{
+    background-image:url(../images/htc133_btn_nav03_on.png);
+}
+#season a{
+    background-image:url(../images/htc133_btn_nav04.png);
+}
+#season a:hover{
+    background-image:url(../images/htc133_btn_nav04_on.png);
+}
+#cake a{
+    background-image:url(../images/htc133_btn_nav05.png);
+}
+#cake a:hover{
+    background-image:url(../images/htc133_btn_nav05_on.png);
+}
+#main{
+    width: 700px;
+    margin-left: 20px;
+    margin-bottom: 20px;
+    float: left;
+    background:#f8f8f8;
+}
+.mainImg{
+    width: 700px;
+    height: 200px;
+    margin-bottom: 20px;
+}
+.itemWrap{
+    font-size: 0.8em;
+    width: 600px;
+    height: 200px;
+    margin: 20px;
+    padding: 20px;
+    border: solid 1px #cdbea0;
+    background-color: #f9f9f9;
+    position: relative;
+}
+.itemImg{
+    width: 250px;
+    float: left;
+}
+.itemImg img{
+    padding: 2px;
+    border: solid 1px #999;
+    background-color: #fff;
+}
+.itemTitle{
+    font-size: 1.2em;
+    font-weight: bolder;
+}
+.itemText{
+    line-height: 1.3em;
+}
+.price{
+    color:#fff;
+    font-weight: bolder;
+    text-align: center;
+    background-color: #3d160d;
+    display: block;
+    padding: 0.2em;
+    margin-top: 20px;
+    width: 8em;
+    float: right;
+}
+.component{
+    width: 350px;
+    border-collapse:collapse;
+}
+.component caption{
+    font-weight: bold;
+}
+.component th,td{
+    border: solid 1px #999;
+    padding: 5px;
+    font-size: 0.8em;
+}
+.component th{
+    background-color: #dedede;
+}
+.component td{
+    text-align: center;
+}
+.rcm{
+    position: absolute;
+    top: 0;
+    left: 0;
+}
+#footer{
+    clear: both;
+    width: 950px;
+    font-size: 0.6em;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    padding-left: 0;
+    padding-right: 0;
+    border-top: dotted 1px #666;
+    text-align: center;
+}
+.component th{
+    background-color: #dedede;
+}
+.component td{
+    text-align: center;
+}
+.rcm{
+    position: absolute;
+    top: 0;
+    left: 0;
+}
+#footer{
+    clear: both;
+    width: 950px;
+    font-size: 0.6em;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    padding-left: 0;
+    padding-right: 0;
+    border-top: dotted 1px #666;
+    text-align: center;
+}

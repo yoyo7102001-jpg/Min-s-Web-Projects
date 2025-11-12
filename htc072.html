@@ -1,0 +1,74 @@
+<!DOCTYPE html> 
+<html lang="ja"> 
+<head> 
+	<meta charset="UTF-8"> 
+	<meta http-equiv="x-ua-compatible" content="IE=edge"> 
+	<meta name=”author” content=”ke1b29,ミン・カウン・ミィン”> 		
+	<title></title> 
+</head> 
+<body>
+    <h2>商品アンケート</h2>
+    
+    <form action="http://click.ecc.ac.jp/ecc/bshu/htc072enq.php" method="post">
+        <table border="0">
+            <tr>
+                <th><label for="name">ユーザー名</label></th>
+                <td><input type="text" id="name" name="name" required></td>
+            </tr>
+            <tr>
+                <th><label for="user_id">ユーザーID</label></th>
+                <td><input type="text" id="user_id" name="user_id" required></td>
+            </tr>
+            <tr>
+                <th><label for="pass">パスワード</label></th>
+                <td><input type="password" id="pass" name="pass" required></td>
+            </tr>
+            <tr>
+                <th><label for="pass_again">パスワード（確認）</label></th>
+                <td><input type="password" id="pass_again" name="pass_again" required></td>
+            </tr>
+            <tr>
+                <th><label for="region">お住まいの地方</label></th>
+                <td>
+                    <select id="region" name="region"> 
+                        <option value="-------"></option>
+                        <option value="北海道">北海道</option>
+                        <option value="東北地方">東北地方</option>
+                        <option value="中部地方">中部地方</option>
+                        <option value="近畿地方">近畿地方</option>
+                        <option value="中国地方">中国地方</option>
+                        <option value="四国地方">四国地方</option>
+                        <option value="九州地方">九州地方</option>
+                    </select>
+                </td>
+            </tr>
+        <tr>
+            <td>どこで知りましたか</td> 
+            <td class="radio">
+                <input type="radio" name="source" value="internet"> インターネット
+                <input type="radio" name="source" value="tv"> テレビ
+                <input type="radio" name="source" value="magazine"> 雑誌・広告
+                <input type="radio" name="source" value="other"> その他
+            </td>
+        </tr>
+        <tr>
+            <td>お得な情報</td>
+            <td>
+                <input type="checkbox" name="offers"> サイトのお得な情報を受取る 
+            </td>
+        </tr>
+        <tr>
+            <td>ご意見ご参考</td>
+            <td><textarea name="comments" rows="4"></textarea></td>
+        </tr>
+        <tr>
+            <td colspan="4" class="button">
+                <input type="reset" value="リセット">
+                <input type="submit" value="送信">
+            </td>
+        </tr>
+        </table>
+    </form>
+</div>    
+</body> 
+</html> 

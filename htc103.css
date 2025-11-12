@@ -1,0 +1,55 @@
+@charset "utf-8";
+/* htc101.html
+    ke2b29
+    ミン・カウン・ミィン
+*/
+body{
+    font-family: 'MS P ゴシック'sans-serif;
+    font-size: 100%;
+    padding: 20px;
+    background-color: #f0ffba;
+    background-image: url(../images/htc103_back.jpg);
+    background-repeat: no-repeat;
+    background-position: left top;
+}
+.mainTitle{
+    color: #3f200e;
+    font-size: 20px;
+    border-bottom: solid 3px #8f7517;
+}
+.subTitle{
+    color: #3f200e;
+    font-size: 20px;
+    margin-left: 5px;
+    border-left: solid 3px #8f7517;
+}
+.set{
+    margin-top: 10px;
+    margin-bottom: 10px;
+    margin-left: 0;
+    margin-right: 0;
+    padding: 10px;
+    border: dotted 1px #453933;
+}
+set p{
+    font-size: 0.7em;
+    margin: 10px;
+    padding-top: 5px;
+    padding-bottom: 5px;
+    padding-left: 0;
+    padding-right: 0;
+    height: 1.5em;
+}
+set image{
+    padding: 2px;
+    background-color: #fff;
+    border: solid 1px #bebebe;
+}
+#drinkMenu{
+    text-align: right;
+}
+.itemTitle{
+    color: #fff;
+    padding: 0.3em;
+    background-color: #281105;
+}
